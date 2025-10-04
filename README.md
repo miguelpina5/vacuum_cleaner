@@ -1,1 +1,2 @@
-# vacuum_cleaner
+# Robótica movil
+## Blog de prácticas
